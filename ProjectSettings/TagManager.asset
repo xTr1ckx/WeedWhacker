@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Background
+  - Foreground
+  - Ground
+  - Platform
+  - Enemy
+  - Doggie
+  - EnemyDead
+  - Wall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - EnemyFlower
+  - Enemy
+  - EnemyDead
+  - Ground
+  - Doggie
+  - Trigger
+  - EnemyBat
+  - PlayerDead
+  - Background
+  - Platform
+  - EnemyGrass
+  - Wall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 3037476995
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Platform
+    uniqueID: 2998940613
+    locked: 0
+  - name: Ground
+    uniqueID: 1090507127
+    locked: 0
+  - name: Foreground
+    uniqueID: 715536711
+    locked: 0
